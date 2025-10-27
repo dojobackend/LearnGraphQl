@@ -1,0 +1,10 @@
+spring:
+  application:
+    name=LearnGraphQl:
+  graphql:
+    schema:
+      locations: classpath:graphql/
+    graphiql:
+      enabled: true
+    http:
+      path: /graphql
